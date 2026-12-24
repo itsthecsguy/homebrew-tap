@@ -1,26 +1,26 @@
 class Ratchet < Formula
   desc "Typecheck your skills and enforce agent rules deterministically across coding-agent harnesses"
   homepage "https://github.com/itsthecsguy/ratchet"
-  version "0.6.0"
+  version "0.6.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/itsthecsguy/ratchet/releases/download/v0.6.0/ratchet-v0.6.0-aarch64-apple-darwin.tar.gz"
-      sha256 "be7687f60855101cafe16d8ba5f41b53ac0a1bde4b85672e297f0e046e859ed1"
+      url "https://github.com/itsthecsguy/ratchet/releases/download/v0.6.1/ratchet-v0.6.1-aarch64-apple-darwin.tar.gz"
+      sha256 "3a2c8e9453c5fe85a42355507d675f3d59d1f9c41a55f1e5ba86b4a78db159a7"
     else
-      url "https://github.com/itsthecsguy/ratchet/releases/download/v0.6.0/ratchet-v0.6.0-x86_64-apple-darwin.tar.gz"
-      sha256 "f44e98e906dbfe45d2a7110e3d4f0f2870defe1ab89ac1f68dfa4d3a5cdcdad8"
+      url "https://github.com/itsthecsguy/ratchet/releases/download/v0.6.1/ratchet-v0.6.1-x86_64-apple-darwin.tar.gz"
+      sha256 "6eb658ca2231c0920b68ae9c715b407bbdb68cd161a55036305cbe73fb5e53d6"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/itsthecsguy/ratchet/releases/download/v0.6.0/ratchet-v0.6.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "6ac415fbc0ee38b2cadf5c11dfc5a314d1949894b4126936d9810d84df99de17"
+      url "https://github.com/itsthecsguy/ratchet/releases/download/v0.6.1/ratchet-v0.6.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "232ae5a0e9080e39cc1b982cee50155c6d9da0592384bacb19745ebb8d31ed3a"
     else
-      url "https://github.com/itsthecsguy/ratchet/releases/download/v0.6.0/ratchet-v0.6.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f61a96fc58fa2bc6a379614c2cfa85a55ba5bde20f88204612e7e1fdf6b02de1"
+      url "https://github.com/itsthecsguy/ratchet/releases/download/v0.6.1/ratchet-v0.6.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "25290154fe8bca73e19af84960aa81e22674be3e3132f6d7e0ccd07e93986dc2"
     end
   end
 
